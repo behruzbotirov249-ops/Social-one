@@ -10,6 +10,8 @@ Legend: [x] completed and verified; [~] partially implemented; [ ] not completed
 - [x] Add browser-local draft saving.
 - [x] Document current prototype limits and architecture.
 - [x] Add GitHub Actions workflow for GitHub Pages deployment.
+- [x] Add a Node.js static validation script to the deployment pipeline.
+- [x] Add `.nojekyll` for static-site hosting.
 - [ ] Enable GitHub Pages in repository Settings (Pages source: GitHub Actions) and verify first deployment URL.
 
 ## Product foundation
