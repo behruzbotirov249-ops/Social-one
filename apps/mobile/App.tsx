@@ -9,9 +9,9 @@ type Tab = "home" | "inbox" | "discover" | "studio" | "saved" | "accounts" | "se
 type Platform = { name: string; subtitle: string; image: ImageSourcePropType; accent: string };
 
 const platforms: Platform[] = [
-  { name: "YouTube", subtitle: "Setup required", image: require("./assets/platforms/youtube.jpg"), accent: "#ff3157" },
-  { name: "Telegram", subtitle: "Setup required", image: require("./assets/platforms/telegram.jpg"), accent: "#27a8e8" },
-  { name: "Instagram", subtitle: "Setup required", image: require("./assets/platforms/instagram.jpg"), accent: "#d946a5" },
+  { name: "YouTube", subtitle: "Setup required", image: require("./assets/platforms/youtube.webp"), accent: "#ff3157" },
+  { name: "Telegram", subtitle: "Setup required", image: require("./assets/platforms/telegram.webp"), accent: "#27a8e8" },
+  { name: "Instagram", subtitle: "Setup required", image: require("./assets/platforms/instagram.webp"), accent: "#d946a5" },
 ];
 
 const copy = {
