@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Social One",
+    "slug": "social-one",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "socialone",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.socialone.app"
+    },
+    "android": {
+      "package": "com.socialone.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#101426"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
