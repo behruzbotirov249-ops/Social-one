@@ -11,7 +11,7 @@ Social One is planned as a multi-platform social workspace for web, iOS and Andr
 - Keep platform-specific UI implementations behind shared design tokens/components when native behavior differs.
 
 ## Proposed system boundaries
-- Mobile clients: React Native + Expo.
+- Mobile clients: React Native + Expo + TypeScript. The first app scaffold is in `apps/mobile` (SDK 58 stable), with localized dashboard UI and supplied YouTube, Telegram and Instagram icon assets.
 - Web client: Next.js/TypeScript when the product moves beyond the current static prototype.
 - API: TypeScript service with modular connector adapters.
 - Data: dedicated PostgreSQL project; Redis for queues/cache; object storage for media.
@@ -50,4 +50,4 @@ Official APIs only. Telegram Bot API does not provide a full personal-account cl
 The currently connected Supabase account exposes a project named `savdolashish` with marketplace tables (profiles, listings, negotiations, orders, offers and messages). It is not identified as a Social One backend, so this repository must not connect to or modify it. Create/select a dedicated Social One Supabase project before provisioning Social One tables or deploying API functions.
 
 ## Current prototype
-The repository's `index.html` is a static UI prototype. Local draft storage is browser-local only. No real account authentication, provider connection, unified feed/inbox, or publishing is implemented.
+The repository's `index.html` is a static web UI prototype. `apps/mobile` contains the first native UI scaffold; its draft composer is in-memory only. Neither client currently has real account authentication, provider connection, unified feed/inbox, or publishing. No real account authentication, provider connection, unified feed/inbox, or publishing is implemented.
