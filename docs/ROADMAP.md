@@ -17,7 +17,8 @@ Legend: [x] completed and verified; [~] partially implemented; [ ] not completed
 ## Product foundation
 - [~] Define modular connector architecture and provider capability states.
 - [x] Select React Native + Expo + TypeScript as the shared iOS/Android mobile technology.
-- [ ] Build the Expo iOS/Android application and validate the Liquid Glass-inspired iPhone experience.
+- [~] Scaffold the Expo iOS/Android app with TypeScript, localized dashboard, bottom navigation and supplied YouTube/Telegram/Instagram assets; device build and QA still required.
+- [ ] Validate the Liquid Glass-inspired iPhone experience and accessibility on physical devices.
 - [ ] Build the production web client and connect it to the shared backend.
 - [ ] Implement real first-party authentication and profile management in a dedicated Social One backend.
 - [ ] Implement per-user preferences, connected-account metadata, activity and saved items in dedicated database with tested RLS.
