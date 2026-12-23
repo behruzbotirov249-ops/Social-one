@@ -16,11 +16,20 @@ Legend: [x] completed and verified; [~] partially implemented; [ ] not completed
 
 ## Product foundation
 - [~] Define modular connector architecture and provider capability states.
-- [ ] Build production web client and mobile apps.
+- [ ] Build production web client and native iOS/Android apps.
 - [ ] Implement real first-party authentication and profile management in a dedicated Social One backend.
 - [ ] Implement per-user preferences, connected-account metadata, activity and saved items in dedicated database with tested RLS.
 - [ ] Implement secure server-side token vault using managed encryption/KMS.
 - [ ] Implement audit, token revocation, account export and deletion.
+
+## New experience requirements
+- [ ] Real-time admin panel: live active users/sessions, signups, provider connection health, sync status, errors, moderation queue and operational metrics.
+- [ ] Admin RBAC: owner, administrator, moderator and support roles; least-privilege permissions, MFA, audit trail and protected admin routes.
+- [ ] Live time and real-time updates: server-sourced UTC timestamps, user-local display, last-sync/heartbeat indicators and WebSocket or realtime event delivery.
+- [ ] iPhone Liquid Glass design system: translucent layered surfaces, material blur, subtle highlights, depth, rounded geometry and restrained motion.
+- [ ] iOS adaptive layouts: safe-area handling, Dynamic Type, light/dark appearance, reduced-motion support, accessible contrast and touch targets.
+- [ ] Progressive enhancement and graceful fallback for browsers/devices without backdrop-filter or advanced visual effects.
+- [ ] Design QA on small and large iPhone screens plus web responsive breakpoints; do not imitate system UI in ways that reduce usability.
 
 ## Integrations
 - [ ] Telegram official integration (Bot API capabilities only unless a compliant MTProto client is separately designed).
@@ -34,10 +43,12 @@ Legend: [x] completed and verified; [~] partially implemented; [ ] not completed
 - [ ] Age assurance, guardian consent and server-enforced child-safety controls before offering child accounts.
 - [ ] Accessibility, localization, security and privacy reviews.
 - [ ] Automated unit, integration, end-to-end and RLS isolation tests.
-- [ ] Monitoring, backups, incident response and production deployment.
+- [ ] Monitoring, alerting, backups, incident response and production deployment.
+- [ ] Load, performance, browser/device compatibility and recovery tests.
 - [ ] Provider app reviews and production credentials.
 
 ## External inputs required
 - A dedicated Social One Supabase project (do not reuse the unrelated `savdolashish` project).
 - Provider developer accounts, app registrations, OAuth client IDs/secrets and approved scopes.
 - Production domain, privacy policy, terms, data-retention and child-safety compliance review.
+- Apple Developer account and signing/distribution setup for a native iPhone app.
