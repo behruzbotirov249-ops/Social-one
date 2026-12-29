@@ -1,4 +1,5 @@
 // Social One
+import ReportButton from "./Report";
 import React, { useCallback, useEffect, useState } from "react";
 import { Modal, Pressable, ScrollView, Text, View } from "react-native";
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
@@ -42,6 +43,7 @@ function Sheet({ name, close }: { name: string; close: () => void }) {
           <Text style={{ color: "#8591aa" }}>{counts[0]} followers · {counts[1]} following</Text>
         </View>
         {user && user.id !== me && <Pressable onPress={toggle} style={{ padding: 13, borderRadius: 24, alignItems: "center", backgroundColor: "#9db7e6" }}><Text style={{ fontWeight: "800", color: "#111522" }}>{status === "accepted" ? "Following" : status ? "Requested" : "Follow"}</Text></Pressable>}
+        {user && user.id !== me && <ReportButton kind="user" reported={user.id} color="#ff8095" language="en" label />}
         {error !== "" && <Text style={{ color: "#ff8095" }}>{error}</Text>}
         {user && <Feed key={version} owner={user.id} language="en" light={false} />}
       </ScrollView>
