@@ -1,6 +1,7 @@
 // Social One
 import Avatar from "./Avatar";
 import UserLink from "./UserLink";
+import ReportButton from "./Report";
 import React, { useState } from "react";
 import { Modal, Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
@@ -54,6 +55,7 @@ export default function Threads({ language, light }: { language: "uz" | "en" | "
               <View key={n.id} style={{ gap: 8, padding: 14, borderRadius: 22, backgroundColor: "rgba(128,140,170,0.14)" }}>
                 <View style={{ flexDirection: "row", justifyContent: "space-between" }}>
                   <UserLink name={n.profiles.username}><View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}><Avatar name={n.profiles.username} size={32} /><Text style={{ color, fontWeight: "800" }}>@{n.profiles.username}</Text></View></UserLink>
+                  {n.owner !== me && <ReportButton kind="thread" reported={n.owner} contentId={n.id} color={color} language={language} />}
                   {n.owner === me && <Pressable accessibilityLabel="Delete" hitSlop={12} onPress={() => run(supabase.from("notes").delete().eq("id", n.id))}><Ionicons name="trash-outline" size={18} color={color} /></Pressable>}
                 </View>
                 <Text style={{ color, fontSize: 16 }}>{n.body}</Text>

@@ -1,6 +1,7 @@
 // Social One
 import Avatar from "./Avatar";
 import UserLink from "./UserLink";
+import ReportButton from "./Report";
 import React, { useCallback, useEffect, useState } from "react";
 import { Alert, Image, Pressable, Text, TextInput, View } from "react-native";
 import * as ImagePicker from "expo-image-picker";
@@ -99,6 +100,7 @@ export default function Feed({ language, light, owner }: { language: "uz" | "en"
         <View key={p.id} style={{ marginBottom: 20, borderRadius: 22, overflow: "hidden", backgroundColor: "rgba(128,140,170,0.14)" }}>
           <View style={{ flexDirection: "row", justifyContent: "space-between", padding: 14 }}>
             <UserLink name={p.name}><View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}><Avatar name={p.name} size={36} /><Text style={{ color, fontWeight: "800" }}>@{p.name}</Text></View></UserLink>
+            {p.owner !== me && <ReportButton kind="post" reported={p.owner} contentId={p.id} color={color} language={language} />}
             {p.owner === me && <Pressable accessibilityLabel="Delete" hitSlop={12} onPress={() => remove(p)}><Ionicons name="trash-outline" size={20} color={color} /></Pressable>}
           </View>
           {p.is_video ? <Video uri={p.url} /> : <Image source={{ uri: p.url }} style={{ width: "100%", aspectRatio: 4 / 5 }} />}
